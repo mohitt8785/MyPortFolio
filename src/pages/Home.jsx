@@ -66,7 +66,7 @@ const Home = () => {
                 </a>
 
                 <a
-                  href="/Mohit_Resume.pdf"
+                  href="/Mohit__Resume.pdf"
                   download="Mohit_Sharma_Resume.pdf"
                   className="w-full rounded-full border border-white/20 px-7 py-3 text-center font-semibold text-white transition hover:-translate-y-1 hover:border-white hover:bg-white/10 sm:w-auto"
                 >
